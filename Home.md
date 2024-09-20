@@ -1,1 +1,1 @@
-Welcome to the FS22_Interaktive-Karte wiki!
+**Dies ist das Wiki für die FS22_Interaktive-Karte.**
